@@ -1,4 +1,4 @@
-# Kabi's Binance Futures Bot (starter)
+# Ragul's Binance Futures Bot (starter)
 This is a starter implementation for the **Binance Futures Order Bot** assignment.
 The project skeleton implements market and limit order CLIs, example advanced strategies (OCO, TWAP),
 input validation and structured logging.
